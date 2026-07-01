@@ -490,17 +490,11 @@ h4 {
   overflow: hidden;
 }
 
-.avatar-name {
-  font-family: 'Syne', sans-serif;
-  font-size: 1.35rem;
-  font-weight: 700;
-  text-align: center;
-  line-height: 1.2;
-  padding: 0 24px;
-  background: var(--accent-grad);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+.avatar-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 .floating-badge {
@@ -1155,11 +1149,6 @@ h4 {
   .avatar-ring {
     width: 220px;
     height: 220px;
-  }
-
-  .avatar-name {
-    font-size: 1rem;
-    padding: 0 16px;
   }
 
   .about-grid {

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohaimenhridoy.dev/sitemap.xml
+Sitemap: https://mohaimenhridoy.vercel.app/sitemap.xml
